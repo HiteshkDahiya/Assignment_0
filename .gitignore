@@ -9,3 +9,7 @@ agent_memory_db/
 db/
 chroma_db/
 my_agent_data.db
+testing_vector_store
+vector_store
+vector_store_fast
+vector_store_st
